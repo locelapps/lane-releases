@@ -1,15 +1,47 @@
-# Lane downloads
+<div align="center">
 
-This page holds the official installers for **Lane**, the calm web browser for Windows by [locel](https://locel.in) that blocks ads and trackers. Lane is in beta.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/lane-dark.svg">
+  <img src="pictures/lane.svg" width="96" alt="">
+</picture>
 
-**Get Lane from [locel.in/downloads](https://locel.in/downloads/#lane).** The Download button there gives you the newest version straight from this page's Releases.
+# Lane for Windows
 
-- Each release has `locel-lane_setup.exe` and `locel-lane_setup.exe.sha256`, its SHA-256 checksum.
-- To check a download, run this in PowerShell in the folder you saved it to, and compare the result with the checksum:
-  ```powershell
-  (Get-FileHash .\locel-lane_setup.exe -Algorithm SHA256).Hash
-  ```
-- Lane's source code isn't published here. This repository only holds release files.
+**Your web. Your lane.**<br>
+A calm web browser that blocks ads and trackers from the first start, and keeps your history on your PC.
+
+<a href="https://github.com/locelapps/lane-releases/releases/latest/download/locel-lane_setup.exe"><img src="pictures/download-windows.svg" width="300" alt="Download Lane for Windows"></a>
+
+This button always gives you the newest version. Lane needs Windows 11, 64-bit.<br>
+Free, with no account. **Lane is in beta testing**, so please tell us what you find at support@locel.in.<br>
+[See what's new](https://github.com/locelapps/lane-releases/releases/latest) · [About Lane](https://locel.in/lane/) · [Get help](https://locel.in/support/)
+
+<img src="pictures/lane.png" width="820" alt="A new tab in Lane, with a search box and a road at dusk">
+
+</div>
+
+## Install
+1. Open **locel-lane_setup.exe** from your Downloads folder.
+2. If Windows shows "Windows protected your PC", choose **More info**, then **Run anyway**.
+3. Choose **Install Lane**. It installs just for you, with no administrator prompt.
+4. Open Lane from the Start menu.
+
+**Already have Lane?** Run the new setup. It updates Lane and keeps your history, bookmarks and settings.
+
+Windows can warn you because Lane isn't signed with a certificate yet.
+
+<details>
+<summary><b>Check your download first</b> (recommended)</summary>
+
+In PowerShell, in the folder you saved it to, run this. The result must be the same as the checksum in [the newest release](https://github.com/locelapps/lane-releases/releases/latest).
+
+```powershell
+(Get-FileHash .\locel-lane_setup.exe -Algorithm SHA256).Hash
+```
+</details>
+
+## About this place
+This page is only for official installers. Lane's source code is not public. GitHub adds two "Source code" files to every release by itself. They hold only this front page, not the app, so you don't need them.
 
 Help and bug reports: [locel.in/support](https://locel.in/support/) or support@locel.in.
 
